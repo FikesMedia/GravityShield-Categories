@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T03:32:49Z",
+  "generated_at": "2026-12-05T05:48:16Z",
   "artifacts": [
     {
       "name": "Latest_List.zip",
-      "size": 69462403
+      "size": 69467375
     },
     {
       "name": "abuse.txt",
@@ -139,7 +139,7 @@
     },
     {
       "name": "games.txt",
-      "size": 570743
+      "size": 570752
     },
     {
       "name": "google_svc.txt",
@@ -159,7 +159,7 @@
     },
     {
       "name": "malware.txt",
-      "size": 60739951
+      "size": 60751728
     },
     {
       "name": "manga.txt",
@@ -171,7 +171,7 @@
     },
     {
       "name": "online_tools.txt",
-      "size": 2156627
+      "size": 2156634
     },
     {
       "name": "pandora.txt",
