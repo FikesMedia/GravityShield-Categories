@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T20:34:47Z",
+  "generated_at": "2026-12-15T22:06:41Z",
   "artifacts": [
     {
       "name": "Latest_List.zip",
-      "size": 69555970
+      "size": 69527781
     },
     {
       "name": "abuse.txt",
@@ -19,7 +19,7 @@
     },
     {
       "name": "adult1.txt",
-      "size": 94371809
+      "size": 94371820
     },
     {
       "name": "adult2.txt",
@@ -159,7 +159,7 @@
     },
     {
       "name": "malware.txt",
-      "size": 61052225
+      "size": 60966714
     },
     {
       "name": "manga.txt",
@@ -267,7 +267,7 @@
     },
     {
       "name": "vpn.txt",
-      "size": 200100
+      "size": 200135
     },
     {
       "name": "web_hosting.txt",
