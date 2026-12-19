@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T01:19:38Z",
+  "generated_at": "2026-12-19T03:03:42Z",
   "artifacts": [
     {
       "name": "Latest_List.zip",
-      "size": 69550718
+      "size": 69553782
     },
     {
       "name": "abuse.txt",
@@ -159,7 +159,7 @@
     },
     {
       "name": "malware.txt",
-      "size": 61049068
+      "size": 61053333
     },
     {
       "name": "manga.txt",
